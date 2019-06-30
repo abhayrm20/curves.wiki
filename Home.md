@@ -3,7 +3,7 @@ Welcome to the curves wiki!
 # Curves
 Plot curves of predefined functions.
 
-#Function numbers
+# Function numbers
 Functions numbers are as follows:
 1. Sin x
 2. Cos x
